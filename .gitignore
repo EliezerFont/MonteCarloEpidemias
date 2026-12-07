@@ -1,0 +1,17 @@
+# Ejecutables
+*.exe
+*.o
+
+# Archivos binarios de la simulacion
+*.bin
+
+# Archivos temporales de Python
+__pycache__/
+*.pyc
+
+# Configuracion del editor
+.vscode/
+
+# Entornos virtuales
+.venv/
+venv/
